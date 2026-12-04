@@ -1,0 +1,966 @@
+/* =========================
+   GLOBAL SETTINGS
+========================= */
+
+:root {
+
+    --primary: #2563eb;
+    --dark: #0f172a;
+    --light: #f1f5f9;
+    --text: #334155;
+    --white: #ffffff;
+
+}
+
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+
+}
+
+body {
+
+    font-family: 'Poppins', sans-serif;
+    background: var(--white);
+    color: var(--text);
+    line-height: 1.7;
+
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px 7%;
+
+    position: sticky;
+    top: 0;
+
+    z-index: 1000;
+
+    background: rgba(255,255,255,0.96);
+
+    box-shadow: 0 2px 15px rgba(0,0,0,0.06);
+
+    transition: 0.3s;
+
+}
+
+.header.scrolled {
+
+    box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+
+}
+
+.logo {
+
+    font-size: 25px;
+    font-weight: 800;
+    color: var(--dark);
+
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+.navbar {
+
+    display: flex;
+    align-items: center;
+}
+
+.navbar a {
+
+    margin-left: 25px;
+
+    color: var(--dark);
+
+    font-size: 14px;
+    font-weight: 500;
+
+    transition: 0.3s;
+
+}
+
+.navbar a:hover,
+.navbar a.active {
+
+    color: var(--primary);
+
+}
+
+.menu-icon {
+
+    display: none;
+
+    font-size: 23px;
+    color: var(--dark);
+
+    cursor: pointer;
+
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero-section {
+
+    padding: 120px 7%;
+
+    background: linear-gradient(
+        135deg,
+        #eff6ff,
+        #ffffff
+    );
+
+}
+
+.hero-container {
+
+    max-width: 1150px;
+
+    margin: auto;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 70px;
+
+}
+
+.hero-image img {
+
+    width: 260px;
+    height: 260px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    border: 7px solid white;
+
+    box-shadow: 0 10px 35px rgba(37,99,235,0.2);
+
+}
+
+.welcome-text {
+
+    color: var(--primary);
+
+    font-size: 13px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+}
+
+.hero-content h1 {
+
+    font-size: 40px;
+    line-height: 1.3;
+
+    margin: 15px 0;
+
+    color: var(--dark);
+
+}
+
+.hero-content h1 span {
+
+    color: var(--primary);
+
+}
+
+.hero-content h2 {
+
+    color: #475569;
+
+    font-size: 23px;
+
+    margin-bottom: 15px;
+
+}
+
+.tagline {
+
+    max-width: 550px;
+
+    margin-bottom: 25px;
+
+    color: #64748b;
+
+}
+
+.hero-buttons {
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn {
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+
+    padding: 12px 23px;
+
+    border-radius: 7px;
+
+    font-weight: 600;
+    font-size: 14px;
+
+    transition: 0.3s;
+
+}
+
+.primary-btn {
+
+    background: var(--primary);
+    color: white;
+
+}
+
+.secondary-btn {
+
+    background: white;
+    color: var(--primary);
+
+    border: 1px solid var(--primary);
+
+}
+
+.btn:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 7px 20px rgba(37,99,235,0.2);
+
+}
+
+
+/* =========================
+   HERO SOCIAL
+========================= */
+
+.hero-social {
+
+    margin-top: 28px;
+
+}
+
+.hero-social a {
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 42px;
+    height: 42px;
+
+    background: white;
+
+    color: var(--primary);
+
+    border-radius: 50%;
+
+    font-size: 19px;
+
+    margin-right: 12px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+
+}
+
+.hero-social a:hover {
+
+    background: var(--primary);
+    color: white;
+
+    transform: translateY(-5px);
+
+}
+
+
+/* =========================
+   COMMON SECTION
+========================= */
+
+.section {
+
+    padding: 90px 7%;
+
+    text-align: center;
+
+}
+
+.section-title {
+
+    font-size: 35px;
+
+    color: var(--dark);
+
+    margin-bottom: 40px;
+
+    font-weight: 700;
+
+}
+
+.section-title span {
+
+    color: var(--primary);
+
+}
+
+.gray-bg {
+
+    background: var(--light);
+
+}
+
+
+/* =========================
+   ABOUT
+========================= */
+
+.about-content {
+
+    max-width: 850px;
+
+    margin: auto;
+
+}
+
+.about-content p {
+
+    font-size: 16px;
+
+    line-height: 2;
+
+    color: #64748b;
+
+}
+
+
+/* =========================
+   SKILLS
+========================= */
+
+.skills-grid {
+
+    max-width: 950px;
+
+    margin: auto;
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 18px;
+
+}
+
+.skill-item {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 14px 25px;
+
+    background: white;
+
+    border-radius: 9px;
+
+    color: var(--dark);
+
+    font-weight: 600;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+
+    transition: 0.3s;
+
+}
+
+.skill-item i {
+
+    color: var(--primary);
+    font-size: 20px;
+
+}
+
+.skill-item:hover {
+
+    transform: translateY(-5px);
+
+    color: var(--primary);
+
+}
+
+
+/* =========================
+   PROJECTS
+========================= */
+
+.projects-grid {
+
+    max-width: 1150px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 25px;
+
+}
+
+.project-card {
+
+    background: rgb(133, 133, 133);
+
+    padding: 30px;
+
+    border-radius: 13px;
+
+    text-align: left;
+
+    border: 1px solid #565758;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+
+    transition: 0.3s;
+
+}
+
+.project-card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow: 0 12px 30px rgba(37,99,235,0.12);
+
+}
+
+.project-icon {
+
+    width: 52px;
+    height: 52px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #2d333b;
+
+    color: var(--primary);
+
+    font-size: 23px;
+
+    border-radius: 10px;
+
+    margin-bottom: 18px;
+
+}
+
+.project-card h3 {
+
+    color: var(--dark);
+
+    margin-bottom: 12px;
+
+    font-size: 20px;
+
+}
+
+.project-card p {
+
+    color: #64748b;
+
+    font-size: 14px;
+
+    margin-bottom: 15px;
+
+}
+
+.tech-stack {
+
+    color: var(--primary);
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    margin-bottom: 20px;
+
+}
+
+
+/* =========================
+   HACKATHON SECTION
+========================= */
+
+.hackathon-section {
+
+    background: #636465;
+
+}
+
+.hackathon-intro {
+
+    max-width: 650px;
+
+    margin: -20px auto 45px;
+
+    color: #64748b;
+
+    line-height: 1.8;
+
+}
+
+.hackathon-grid {
+
+    max-width: 1150px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+
+}
+
+.hackathon-card {
+
+    background: rgb(135, 131, 131);
+
+    padding: 32px;
+
+    border-radius: 15px;
+
+    border: 1px solid #e2e8f0;
+
+    box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+
+    text-align: left;
+
+    transition: 0.3s;
+
+}
+
+.hackathon-card:hover {
+
+    transform: translateY(-9px);
+
+    box-shadow: 0 15px 35px rgba(37,99,235,0.13);
+
+}
+
+.hackathon-icon {
+
+    width: 58px;
+    height: 58px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #5d5f61;
+
+    color: var(--primary);
+
+    border-radius: 13px;
+
+    font-size: 25px;
+
+    margin-bottom: 20px;
+
+}
+
+.hackathon-label {
+
+    display: inline-block;
+
+    padding: 6px 13px;
+
+    background: #5f6267;
+
+    color: var(--primary);
+
+    border-radius: 20px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    margin-bottom: 15px;
+
+}
+
+.hackathon-card h3 {
+
+    font-size: 20px;
+
+    color: var(--dark);
+
+    margin-bottom: 13px;
+
+}
+
+.hackathon-card p {
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+    color: #64748b;
+
+    margin-bottom: 22px;
+
+}
+
+.achievement-badge {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 10px 14px;
+
+    background: #676767;
+
+    color: var(--primary);
+
+    border-radius: 8px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+}
+
+#hackathons {
+
+    scroll-margin-top: 85px;
+
+}
+
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact-text {
+
+    color: #64748b;
+
+    margin-bottom: 25px;
+
+}
+
+.contact-details {
+
+    margin-top: 25px;
+
+    color: #475569;
+
+}
+
+.contact-details i {
+
+    color: var(--primary);
+
+    margin-right: 8px;
+
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+
+    padding: 25px 7%;
+
+    background: var(--dark);
+
+    color: rgb(47, 65, 74);
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 15px;
+
+}
+
+.footer p {
+
+    font-size: 13px;
+
+}
+
+.social-icons {
+
+    display: flex;
+
+    gap: 12px;
+
+}
+
+.social-icons a {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 38px;
+    height: 38px;
+
+    background: #1e293b;
+
+    color: rgb(47, 45, 45);
+
+    border-radius: 50%;
+
+    transition: 0.3s;
+
+}
+
+.social-icons a:hover {
+
+    background: var(--primary);
+
+    transform: translateY(-4px);
+
+}
+
+
+/* =========================
+   RESPONSIVE TABLET
+========================= */
+
+@media(max-width:1000px) {
+
+    .hackathon-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+}
+
+
+/* =========================
+   RESPONSIVE MOBILE
+========================= */
+
+@media(max-width:768px) {
+
+    .header {
+
+        padding: 16px 5%;
+
+    }
+
+    .menu-icon {
+
+        display: block;
+
+    }
+
+    .navbar {
+
+        position: absolute;
+
+        top: 100%;
+
+        left: 0;
+
+        width: 100%;
+
+        background: rgb(28, 45, 75);
+
+        display: none;
+
+        flex-direction: column;
+
+        padding: 15px 0;
+
+        box-shadow: 0 8px 15px rgba(0,0,0,0.08);
+
+    }
+
+    .navbar.active {
+
+        display: flex;
+
+    }
+
+    .navbar a {
+
+        margin: 12px 0;
+
+    }
+
+    .hero-section {
+
+        padding: 75px 5%;
+
+    }
+
+    .hero-container {
+
+        flex-direction: column;
+
+        text-align: center;
+
+        gap: 35px;
+
+    }
+
+    .hero-image img {
+
+        width: 190px;
+        height: 190px;
+
+    }
+
+    .hero-content h1 {
+
+        font-size: 30px;
+
+    }
+
+    .hero-content h2 {
+
+        font-size: 20px;
+
+    }
+
+    .hero-buttons {
+
+        justify-content: center;
+
+    }
+
+    .hero-social {
+
+        text-align: center;
+
+    }
+
+    .section {
+
+        padding: 65px 5%;
+
+    }
+
+    .section-title {
+
+        font-size: 28px;
+
+    }
+
+    .projects-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .hackathon-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .hackathon-card {
+
+        padding: 25px;
+
+    }
+
+    .footer {
+
+        flex-direction: column;
+
+        text-align: center;
+
+    }
+
+}
+
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media(max-width:400px) {
+
+    .hero-content h1 {
+
+        font-size: 25px;
+
+    }
+
+    .btn {
+
+        padding: 11px 16px;
+
+        font-size: 12px;
+
+    }
+
+    .section-title {
+
+        font-size: 25px;
+
+    }
+
+}
