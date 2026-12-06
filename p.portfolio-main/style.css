@@ -5,10 +5,10 @@
 :root {
 
     --primary: #2563eb;
-    --dark: #0f172a;
-    --light: #f1f5f9;
+    --dark: #355252;
+    --light: #cbe1f7;
     --text: #334155;
-    --white: #ffffff;
+    --white: #b4b8ba;
 
 }
 
@@ -52,9 +52,9 @@ a {
 
     z-index: 1000;
 
-    background: rgba(255,255,255,0.96);
+    background: rgba(87, 157, 163, 0.96);
 
-    box-shadow: 0 2px 15px rgba(0,0,0,0.06);
+    box-shadow: 0 2px 15px rgba(175, 36, 36, 0.06);
 
     transition: 0.3s;
 
@@ -369,7 +369,7 @@ a {
 
     line-height: 2;
 
-    color: #64748b;
+    color: #09090a;
 
 }
 
@@ -404,7 +404,7 @@ a {
 
     padding: 14px 25px;
 
-    background: white;
+    background: rgb(199, 176, 176);
 
     border-radius: 9px;
 
@@ -488,7 +488,7 @@ a {
     align-items: center;
     justify-content: center;
 
-    background: #2d333b;
+    background: #0b121b;
 
     color: var(--primary);
 
@@ -512,7 +512,7 @@ a {
 
 .project-card p {
 
-    color: #64748b;
+    color: #0e0f10;
 
     font-size: 14px;
 
@@ -549,7 +549,7 @@ a {
 
     margin: -20px auto 45px;
 
-    color: #64748b;
+    color: #e4dae2;
 
     line-height: 1.8;
 
@@ -571,7 +571,7 @@ a {
 
 .hackathon-card {
 
-    background: rgb(135, 131, 131);
+    background: rgb(115, 157, 215);
 
     padding: 32px;
 
@@ -579,7 +579,7 @@ a {
 
     border: 1px solid #e2e8f0;
 
-    box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+    box-shadow: 0 6px 20px rgba(136, 51, 51, 0.05);
 
     text-align: left;
 
@@ -591,7 +591,7 @@ a {
 
     transform: translateY(-9px);
 
-    box-shadow: 0 15px 35px rgba(37,99,235,0.13);
+    box-shadow: 0 15px 35px rgba(243, 243, 244, 0.13);
 
 }
 
@@ -605,7 +605,7 @@ a {
     align-items: center;
     justify-content: center;
 
-    background: #5d5f61;
+    background: #071727;
 
     color: var(--primary);
 
@@ -623,7 +623,7 @@ a {
 
     padding: 6px 13px;
 
-    background: #5f6267;
+    background: #607391;
 
     color: var(--primary);
 
@@ -653,7 +653,7 @@ a {
 
     line-height: 1.8;
 
-    color: #64748b;
+    color: #1c2634;
 
     margin-bottom: 22px;
 
@@ -669,7 +669,7 @@ a {
 
     padding: 10px 14px;
 
-    background: #676767;
+    background: #d6dbe6;
 
     color: var(--primary);
 
@@ -694,7 +694,7 @@ a {
 
 .contact-text {
 
-    color: #64748b;
+    color: #1e252e;
 
     margin-bottom: 25px;
 
